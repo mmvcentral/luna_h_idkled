@@ -1,0 +1,46 @@
+;***************************************************************************;
+;******************* Created in Fighter Factory Ultimate *******************;
+;*******************     http://virtualltek.mgbr.net     *******************;
+;***************************************************************************;
+
+[Info]
+name = "Luna Himeki"
+displayname = "Luna_Himeki_A"
+versiondate = 01,23,2012
+mugenversion = 04,14,2002
+author = "IDKLED"
+pal.defaults = 1, 2, 3, 4, 5, 6
+
+[Files]
+sprite = Luna.sff
+anim = Luna.air
+sound = Luna.snd
+cmd = Luna.cmd
+cns = Luna.cns
+stcommon = common1.cns
+st = Luna.cns
+st1 = Compatibility.st
+st2 = Config.st
+st3 = Helpers.st
+st4 = System.st
+st5 = Poses.st
+st6 = NormalMoves.st
+st7 = SuperMoves.st
+st8 = HyperMoves.st
+st9 = TargetMoves.st
+pal1 = Color\Luna01.act
+pal2 = Color\Luna02.act
+pal3 = Color\Luna03.act
+pal4 = Color\Luna04.act
+pal5 = Color\Luna05.act
+pal6 = Color\Luna06.act
+pal7 = Color\Luna07.act
+pal8 = Color\Luna08.act
+pal9 = Color\Luna09.act
+pal10 = Color\Luna10.act
+pal11 = Color\LunaEX11.act
+pal12 = Color\LunaEX12.act
+
+[Arcade]
+intro.storyboard = 
+ending.storyboard = 
